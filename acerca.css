@@ -1,0 +1,22 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(225, 181, 181);
+    color: rgb(33, 33, 33);
+    margin: 0;
+    padding: 5px;
+}
+h2{
+    color: rgb(68, 9, 9);
+    border: 10px rgb(40, 21, 24);
+    border-radius: 10px;
+}
+h3{
+    color: rgb(68, 3, 3);
+    border: 10px rgb(40, 21, 24);
+    border-radius: 10px;
+}
+.imagenes{
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}

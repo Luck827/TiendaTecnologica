@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas</title>
+    <link rel="stylesheet" href="estilosProductos.css">
+</head>
+<body>
+    <h2>Productos en oferta</h2>
+    <div class="productos">
+        <article class="producto">
+            <img src="img\impre.jpeg" 
+                alt="Impresora EPSON">
+            <h3>Impresora EPSON</h3>
+            <p>Para imprimir documentos en papel :v</p>
+            <!-- uso "del" para que el precio salga tachado -->
+            <del>Bs 2.000</del>
+            <!-- creo la clase descuento para poder ponerle un estilo -->
+            <span class="descuento">-45%</span>
+            <p class="precio">Bs 1.100</p>
+            <button type="button" class="btnDetalle">Ver detalles</button>
+            <p class="detalle" hidden>Marca EPSON, Garantia de 1 año</p>
+        </article>
+        <article class="producto">
+            <img src="img\plac.jpeg" 
+                alt="Tarjeta_Madre">
+            <h3>Tarjeta Madre</h3>
+            <p>Ideal para iniciar con un buen equipo :v</p>
+            <!-- uso "del" para que el precio salga tachado -->
+            <del>Bs 4.200</del>
+            <!-- creo la clase descuento para poder ponerle un estilo -->
+            <span class="descuento">-50%</span>
+            <p class="precio">Bs 2.100</p>
+            <button type="button" class="btnDetalle">Ver detalles</button>
+            <p class="detalle" hidden>Marca MACROVIP, Garantia de 1 año,  2 ranuras para RAM</p>
+        </article>
+        <article class="producto">
+            <img src="img\parlan.jpeg" 
+                alt="Parlantes">
+            <h3>Parlantes</h3>
+            <p>para habiliar el audio de tu PC :D</p>
+            <!-- uso "del" para que el precio salga tachado -->
+            <del>Bs 950</del>
+            <!-- creo la clase descuento para poder ponerle un estilo -->
+            <span class="descuento">-40%</span>
+            <p class="precio">Bs 570</p>
+            <button type="button" class="btnDetalle">Ver detalles</button>
+            <p class="detalle" hidden>Marca HP, Garantia de 2 años, sonido de alta calidad</p>
+        </article>
+    </div>
+    <script src="producto.js"></script>
+</body>
+</html>

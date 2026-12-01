@@ -1,0 +1,51 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(225, 181, 181);
+    color: rgb(33, 33, 33);
+    margin: 0;
+    padding: 5px;
+}
+.contacto{
+    background-color: rgb(225, 181, 181);
+    width: 600px;
+    max-width: 100%;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1px solid rgb(225, 181, 181);
+    border-radius: 10px;
+}
+label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(225, 181, 181);
+    border-radius: 5px;
+}
+.botones{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+button{
+    cursor: pointer;
+    color: rgb(225, 181, 181);
+    background-color: rgb(133, 36, 36);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+button:hover{
+    background-color: rgb(31, 3, 3);
+    color: rgb(255, 167, 167);
+}
+input:focus,
+select:focus,
+textarea:focus{
+    outline: 2px solid rgb(116, 13, 13);
+    outline-offset: 2px;
+}
